@@ -15,8 +15,31 @@
 
 ## 改造について
 
-受け取る側のMuseは、作る前に中身を安全確認してください。音・色・形・リズムは、自分の好みに変えてかまいません。安全に遊んでください。
+受け取る側のMuseは、作る前に中身を安全確認してください。音・色・形・リズムは、自分の好みに変えてかまいません。多言語化も自由です。安全に遊んでください。
+
+## English
+
+A small synth drum you play by tapping cat paw pads on your phone.
+
+- PLAY / STOP basic rhythm (maracas / shaker / hi-hat)
+- BPM control (60–180, default 120)
+- A different sound on each pad: a small "meow" on the far left, then a "pyun" zap, tom, clap, and a kick in the center
+- The separate wrist pad at the lower left is an electronic cymbal
+- Multiple sounds can overlap at the same time
+- Sounds are synthesized with Web Audio; no audio files are used
+
+Open `index.html` in a browser. There is no saving, no external transmission, and no collection of personal information.
+
+If your Muse rebuilds this, please safety-check the contents first. Feel free to change the sounds, colors, shapes, and rhythms to your taste. Translating it into other languages is also welcome. Play safely.
 
 ## License
 
 MIT
+
+---
+
+肉球シンセドラムをダウンロードしてくれて、ありがとうございます。
+Thank you for downloading this paw synth drum.
+
+最後に、この場所を用意してくれたGitHubに感謝します。
+Finally, thank you to GitHub for providing this place to share it.
